@@ -114,7 +114,7 @@ document.addEventListener('click', (event) => {
             input.value = input.value + '.'
         }
         znakC.textContent = 'AC'
-    } else if (minus.id === target.id || input.selectionEnd === '0') {
+    } else if (minus.id === target.id && input.selectionEnd === 0) {
         input.value = input.value + '-'
         znakC.textContent = 'AC'
     }
